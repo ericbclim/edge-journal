@@ -1,0 +1,34 @@
+# Local storage files
+*.local
+*.cache
+
+# Node modules (if we ever add npm)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build artifacts
+*.log
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+~
+
+# Backup files
+*.bak
+*.backup
+trading-journal-backup.json
+
+# Screenshots (will add later)
+assets/*.png
+assets/*.jpg
+assets/*.jpeg
