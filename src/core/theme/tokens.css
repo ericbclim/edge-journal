@@ -1,0 +1,55 @@
+/* src/core/theme/tokens.css
+   All design tokens as CSS custom properties.
+   Light mode is the default. Dark mode overrides are applied
+   when the 'dark' class is present on <html> (set by uiStore). */
+
+:root {
+  --bg-page:       #f5f5f3;
+  --bg-surface:    #ffffff;
+  --bg-secondary:  #f1efe8;
+  --text-primary:  #2c2c2a;
+  --text-secondary:#5f5e5a;
+  --text-muted:    #888780;
+  --border:        #e0ded8;
+  --accent:        #185fa5;
+  --accent-bg:     #e6f1fb;
+  --green:         #3b6d11;
+  --green-bg:      #eaf3de;
+  --red:           #a32d2d;
+  --red-bg:        #fcebeb;
+  --amber:         #854f0b;
+  --amber-bg:      #faeeda;
+  --radius:        8px;
+  --radius-lg:     12px;
+}
+
+.dark {
+  --bg-page:       #1a1a18;
+  --bg-surface:    #242422;
+  --bg-secondary:  #2c2c2a;
+  --text-primary:  #f1efe8;
+  --text-secondary:#b4b2a9;
+  --text-muted:    #888780;
+  --border:        #3a3a38;
+  --accent:        #85b7eb;
+  --accent-bg:     #0c447c;
+  --green:         #c0dd97;
+  --green-bg:      #173404;
+  --red:           #f7c1c1;
+  --red-bg:        #501313;
+  --amber:         #fac775;
+  --amber-bg:      #412402;
+}
+
+/* Session badge colours */
+.session-london   { background: #e6f1fb; color: #185fa5; }
+.session-newyork  { background: #faeeda; color: #854f0b; }
+.session-asian    { background: #eaf3de; color: #3b6d11; }
+.session-overlap  { background: #fbeaf0; color: #993556; }
+.session-offhours { background: #f1efe8; color: #5f5e5a; }
+
+.dark .session-london   { background: #0c447c; color: #85b7eb; }
+.dark .session-newyork  { background: #412402; color: #fac775; }
+.dark .session-asian    { background: #173404; color: #c0dd97; }
+.dark .session-overlap  { background: #4b1528; color: #ed93b1; }
+.dark .session-offhours { background: #2c2c2a; color: #888780; }
